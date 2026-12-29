@@ -9,7 +9,7 @@
 	<exclude-pattern type="relative">^packages/*</exclude-pattern>
 	<exclude-pattern type="relative">^vendor/*</exclude-pattern>
 
-	<rule ref="PronamicWP">
+	<rule ref="SolveBeamWP">
 
 	</rule>
 </ruleset>
