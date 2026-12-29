@@ -4,8 +4,8 @@ A modern WordPress plugin boilerplate by SolveBeam, providing a structured found
 
 ## Requirements
 
-- PHP 8.2+
-- WordPress 6.7+
+- PHP 8.4+
+- WordPress 7.0+
 - Composer
 - Node.js / npm
 
